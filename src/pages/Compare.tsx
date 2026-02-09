@@ -260,9 +260,16 @@ export default function Compare() {
                                     </div>
 
                                     <div className="grid md:grid-cols-2 gap-8 relative mt-8">
-                                        {/* VS Badge */}
+                                        {/* VS Badge (Desktop) */}
                                         <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 hidden md:flex w-14 h-14 rounded-full bg-background border-4 border-card items-center justify-center shadow-lg transform rotate-12 hover:rotate-0 transition-transform duration-300">
                                             <span className="font-black text-primary text-xl italic">VS</span>
+                                        </div>
+
+                                        {/* VS Badge (Mobile) */}
+                                        <div className="md:hidden flex items-center justify-center my-[-10px] relative z-10">
+                                            <div className="w-10 h-10 rounded-full bg-background border-2 border-border flex items-center justify-center shadow-md">
+                                                <span className="font-bold text-primary italic text-sm">VS</span>
+                                            </div>
                                         </div>
 
                                         {/* Product 1 */}

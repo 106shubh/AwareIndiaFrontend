@@ -172,9 +172,7 @@ export default function Home() {
             style={{ y: heroY, opacity, x: useTransform(mouseX, [-0.5, 0.5], [-20, 20]), rotateX: useTransform(mouseY, [-0.5, 0.5], [5, -5]) }}
             className="text-center max-w-5xl mx-auto perspective-1000"
           >
-            {/* REMOVED: Sparkles Badge */}
-
-            <h1 className="text-5xl md:text-7xl lg:text-9xl font-bold mb-8 leading-[0.9] tracking-tighter">
+            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-9xl font-bold mb-8 leading-[0.9] tracking-tighter">
               Know what <br className="hidden md:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">you eat</span>{' '}
               <span className="relative inline-block">
@@ -192,7 +190,7 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.6 }}
-              className="text-xl md:text-2xl text-muted-foreground mb-12 max-w-2xl mx-auto leading-relaxed"
+              className="text-xl md:text-2xl text-muted-foreground mb-12 max-w-2xl mx-auto leading-relaxed px-4"
             >
               Scan packages instantly. Detect hidden additives. <br className="hidden md:block" />
               Get personalized health insights in your pocket.
@@ -230,20 +228,17 @@ export default function Home() {
             </motion.div>
           </motion.div>
         </div>
-
-        {/* REMOVED: Scroll Indicator */}
-
       </section>
 
       {/* Features Section */}
-      <section id="features" className="py-32 relative">
+      <section id="features" className="py-20 md:py-32 relative">
         <div className="container mx-auto px-4 relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: false, margin: "-100px" }}
             transition={{ duration: 0.8 }}
-            className="text-center mb-20"
+            className="text-center mb-12 md:mb-20"
           >
             <h2 className="text-4xl md:text-6xl font-bold mb-6 tracking-tighter">
               Everything you need to <br />
@@ -254,7 +249,7 @@ export default function Home() {
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 px-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 px-4">
             {features.map((feature, index) => (
               <motion.div
                 key={feature.title}
@@ -278,7 +273,7 @@ export default function Home() {
       </section>
 
       {/* How It Works Section */}
-      <section id="how-it-works" className="py-32 relative overflow-hidden bg-black/20">
+      <section id="how-it-works" className="py-20 md:py-32 relative overflow-hidden bg-black/20">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(34,197,94,0.05),transparent_70%)] pointer-events-none" />
 
         <div className="container mx-auto px-4 relative z-10">
@@ -286,7 +281,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: false, margin: "-100px" }}
-            className="text-center mb-24"
+            className="text-center mb-16 md:mb-24"
           >
             <h2 className="text-4xl md:text-6xl font-bold mb-6 tracking-tight">
               How it works
@@ -296,7 +291,7 @@ export default function Home() {
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-3 gap-16 max-w-7xl mx-auto relative px-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-16 max-w-7xl mx-auto relative px-4">
             {/* Connecting Line */}
             <div className="hidden md:block absolute top-[100px] left-[20%] right-[20%] h-[2px] bg-gradient-to-r from-transparent via-border to-transparent -z-10" />
 
@@ -329,29 +324,29 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-32 relative overflow-hidden">
+      <section className="py-20 md:py-32 relative overflow-hidden">
         <div className="container mx-auto px-4 max-w-6xl">
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="relative rounded-[3rem] overflow-hidden border border-white/10 bg-gradient-to-br from-card to-background p-12 md:p-32 text-center shadow-2xl"
+            className="relative rounded-[3rem] overflow-hidden border border-white/10 bg-gradient-to-br from-card to-background p-8 md:p-32 text-center shadow-2xl"
           >
             <div className="absolute inset-0 bg-[url('/noise.png')] opacity-20 bg-repeat" />
             <div className="absolute -top-[50%] -left-[50%] w-[200%] h-[200%] bg-[radial-gradient(circle_at_center,rgba(34,197,94,0.1),transparent_50%)] animate-pulse-slow pointer-events-none" />
 
             <div className="relative z-10">
-              <h2 className="text-5xl md:text-7xl font-bold mb-8 tracking-tighter">
+              <h2 className="text-4xl md:text-5xl md:text-7xl font-bold mb-8 tracking-tighter">
                 Ready to eat <br />
                 <span className="gradient-text">smarter?</span>
               </h2>
-              <p className="text-2xl text-muted-foreground mb-12 max-w-3xl mx-auto">
+              <p className="text-xl md:text-2xl text-muted-foreground mb-12 max-w-3xl mx-auto">
                 Join thousands of health-conscious users who trust Aware India today.
               </p>
               <Button
                 size="lg"
                 onClick={handleGetStarted}
-                className="h-20 px-12 text-2xl rounded-full bg-white text-black hover:bg-gray-100 shadow-[0_20px_40px_-15px_rgba(255,255,255,0.2)] hover:scale-105 transition-all duration-300"
+                className="h-16 md:h-20 px-8 md:px-12 text-xl md:text-2xl rounded-full bg-white text-black hover:bg-gray-100 shadow-[0_20px_40px_-15px_rgba(255,255,255,0.2)] hover:scale-105 transition-all duration-300 w-full md:w-auto"
               >
                 Get Started Now
               </Button>

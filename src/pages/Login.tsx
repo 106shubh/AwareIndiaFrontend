@@ -193,12 +193,14 @@ export default function Login() {
       </div>
 
       {/* Form Side */}
-      <div className="w-full lg:w-1/2 flex flex-col p-6 md:p-12 relative overflow-hidden">
+      <div className="w-full lg:w-1/2 flex flex-col p-4 md:p-12 relative overflow-hidden">
         {/* Mobile Background Elements */}
+        <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent lg:hidden pointer-events-none" />
         <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-[80px] -translate-y-1/2 translate-x-1/2 lg:hidden" />
+        <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/10 rounded-full blur-[80px] translate-y-1/2 -translate-x-1/2 lg:hidden" />
 
-        <div className="flex-1 flex flex-col justify-center max-w-md mx-auto w-full z-10">
-          <Link to="/" className="inline-flex items-center gap-2 mb-12 hover:opacity-80 transition-opacity self-start">
+        <div className="flex-1 flex flex-col justify-center max-w-md mx-auto w-full z-10 pt-8 lg:pt-0">
+          <Link to="/" className="inline-flex items-center gap-2 mb-8 md:mb-12 hover:opacity-80 transition-opacity self-start">
             <div className="w-8 h-8 rounded-lg bg-primary/20 flex items-center justify-center">
               <ScanLine className="w-5 h-5 text-primary" />
             </div>
@@ -211,7 +213,7 @@ export default function Login() {
             transition={{ duration: 0.5 }}
           >
             <div className="mb-8">
-              <h1 className="text-3xl font-bold mb-2">
+              <h1 className="text-2xl md:text-3xl font-bold mb-2">
                 {activeTab === 'login' ? 'Welcome back' : 'Create an account'}
               </h1>
               <p className="text-muted-foreground">
